@@ -1,10 +1,10 @@
-Welcome to the conky_007 wiki!
-![](2019-12-21-033535_1600x900_scrot.png)
+# Welcome to the conky_007 wiki!
+![](https://raw.githubusercontent.com/solarimix/conky_007/master/2019-12-21-033535_1600x900_scrot.png)
 
 .conkrc for Devuan running Beowulf (3) x86_63,modifiable for one or multiple CPU's
 
-
-  <this is a simple one line conky rc file that goes in your home directory, it runs like with old conky-std of Debian stretch fame.>
+**this is a simple one line conky rc file that goes in your home directory, it runs like with old conky-std of Debian stretch fame**
+  <.>
     Copyright (C) <2019>  <Luciano Juan Hernandez>
 
     This program is free software: you can redistribute it and/or modify
